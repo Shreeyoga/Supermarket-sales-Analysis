@@ -1,0 +1,1 @@
+The main objective is to identify patterns and trends in customer purchases, product performance, and revenue generation. Using data analysis techniques and visualization tools, the dataset is explored to understand factors such as product category demand, peak sales periods, payment methods, and customer demographics.
